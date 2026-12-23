@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">FreeVid AI</string>
+    <string name="studio_tagline">Free AI Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_video">Video</string>
+    <string name="nav_image">Image</string>
+    <string name="nav_creations">Creations</string>
+
+    <!-- Headers -->
+    <string name="video_studio_title">AI Video Studio</string>
+    <string name="video_studio_subtitle">Create 4-scene Hindi &amp; English videos free on device</string>
+    <string name="image_studio_title">AI Image Studio</string>
+    <string name="image_studio_subtitle">Generate crisp Flux artwork at zero cost</string>
+    <string name="creations_title">Recent Creations</string>
+    <string name="creations_subtitle">Saved locally on your device</string>
+
+    <!-- Mode Badges -->
+    <string name="badge_free_mode">100% Free Mode</string>
+    <string name="badge_no_key">No Billing Required</string>
+
+    <!-- Inputs & Controls -->
+    <string name="prompt_label">Describe your scene (Hindi or English)</string>
+    <string name="prompt_placeholder_video">e.g. रात की बारिश में मुंबई की सड़कों पर चमकती नीली रोशनी… or Futuristic Tokyo alley in neon rain</string>
+    <string name="prompt_placeholder_image">e.g. हिमालय पर सुनहरी सुबह की रोशनी… or Cozy cyberpunk cafe glowing at night</string>
+    <string name="quick_prompts_label">Try a starter prompt</string>
+    <string name="aspect_ratio_label">Aspect Ratio</string>
+    <string name="style_preset_label">Visual Style</string>
+    <string name="duration_label">Video Duration</string>
+    <string name="options_label">Studio Options</string>
+
+    <!-- Toggles -->
+    <string name="toggle_auto_enhance">Auto-Enhance Prompt</string>
+    <string name="toggle_auto_enhance_desc">Expands ideas into 4 scenes with Gemini AI (auto fallback)</string>
+    <string name="toggle_captions">Show Scene Captions</string>
+    <string name="toggle_captions_desc">Burns crisp Hindi/English subtitles onto video frames</string>
+    <string name="toggle_random_seed">Random Seed</string>
+    <string name="toggle_random_seed_desc">Fresh variation every generation</string>
+    <string name="seed_label">Custom Seed</string>
+    <string name="audio_section_label">Background Music (MP3 / WAV)</string>
+    <string name="audio_pick_button">Pick Audio</string>
+    <string name="audio_remove">Remove</string>
+    <string name="audio_none">Optional — silent if none picked</string>
+
+    <!-- Actions -->
+    <string name="btn_generate_video">Generate %1$ds Video</string>
+    <string name="btn_generate_image">Generate Image</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save_gallery">Save to Gallery</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_regenerate">New Seed</string>
+    <string name="btn_regen_scene">Regenerate</string>
+    <string name="btn_edit_caption">Edit Caption</string>
+    <string name="btn_reuse_prompt">Use Prompt</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_start_creating">Start Creating</string>
+
+    <!-- Storyboard & Status -->
+    <string name="storyboard_title">4-Scene Storyboard</string>
+    <string name="storyboard_subtitle">Tap Regenerate on any scene to swap its visual</string>
+    <string name="empty_preview_video">Your rendered MP4 will appear here with smooth motion &amp; crossfades.</string>
+    <string name="empty_preview_image">Your generated Flux image will appear here ready to save.</string>
+    <string name="empty_creations_title">No creations yet</string>
+    <string name="empty_creations_desc">Generate your first AI image or 15-second video and it will be saved right here.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_images">Images</string>
+    <string name="notice_saved_gallery">Saved to Gallery!</string>
+    <string name="notice_save_failed">Could not save to Gallery.</string>
+    <string name="notice_deleted">Creation deleted</string>
+    <string name="notice_prompt_loaded">Prompt loaded into studio</string>
+    <string name="error_empty_prompt">Please enter a prompt in Hindi or English first.</string>
+    <string name="error_generic_title">Something went wrong</string>
+    <string name="crash_recovery_title">Studio Recovery</string>
+    <string name="crash_recovery_body">An unexpected error occurred. Your saved creations are safe on this device.</string>
+    <string name="crash_recovery_button">Restart Studio</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">FreeVid AI logo</string>
+    <string name="cd_clear_prompt">Clear prompt text</string>
+    <string name="cd_randomize_seed">Pick random seed</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_mute_unmute">Mute or unmute video audio</string>
+    <string name="cd_generated_image">Generated AI artwork</string>
+    <string name="cd_creation_thumbnail">Creation thumbnail</string>
+    <string name="cd_empty_gallery">Empty creations gallery illustration</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "FreeVid AI",
+  "description": "Free AI image and 15-second video studio with Hindi and English storyboarding, Ken Burns effects, captions, and MP3/WAV audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
